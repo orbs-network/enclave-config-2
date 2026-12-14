@@ -1,0 +1,40 @@
+{
+  "buildArgs": {
+    "AUDIT_AWS_KMS_REGION": "ap-northeast-1",
+    "AUDIT_AWS_SECRETS": "AUDIT_SECRET_CONFIG=AQICAHisrBXr20rOJAEhNeSj+UcYJiRfRMSm1MQsJDa7C/vl9AG9oKY2/uslX7c6UO0K/DVGAAACDjCCAgoGCSqGSIb3DQEHBqCCAfswggH3AgEAMIIB8AYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAzT7Oz7oYXZ/z9E7O0CARCAggHBASIj05VH/6OQe+8p1hKxdIbk2YiO1iTisqAXW268rcl9y9k3Bkry2S72jWs6r9YMEkU/yRaNyvFYiY7jg7oWcw2IHdXVKi7+3x1feNmoOMZ9myXqIoj05HKcsU8jTrlMIDs2xN4X3wzthnOiJcQJaTNxqqHLFyuFAK2gepwKciWABvLO1OfP51XoBUG4uIWix3sJxI0hX2Wcd8oJTy7NR1fwTrAKFT3vW0Al+O305DY0Fxx+PHD4bpjyiKw/+Q/2qNZAlSGUSoqoWFs4OamTR/wi/R7lZFl+UceQe1WvCsSLVuRgey6954XIWOKLoxzSn75zNVwpILMgTzQA1hKgK/bqur0Y3sPPR3jTDNmeiaQcP81E6tZqOmZsGBguI9UTCS5PT1Z65jCvK2x2FoJdxu8FuK5f9sMrB3WhrzHLeK81ZATgzIHg8/82vocRwQSZqFLKuRmTqT/9zF0HMA62/uvyhMklOXBuby60GC1VZvyIc3I7iYsB7uhf+jJJpoDUFaQmkN+sOAzmoIzx042vXv62Q3FfVQ3sBZQO55ZBztCBBNj0eRDNpvPpsJY31ImV6dwRscdJjEufGQYBLtDuNnE=,AUDIT_SECRET_TELEGRAM_BOT_TOKEN=AQICAHisrBXr20rOJAEhNeSj+UcYJiRfRMSm1MQsJDa7C/vl9AGLE5nYCuF7OIaOcrWGmqHyAAAAjTCBigYJKoZIhvcNAQcGoH0wewIBADB2BgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDIv4T/JMMMc8OhJIHAIBEIBJjkPyzFrjBgafJ2WMtFLSIgsiSXb86tpjrtex0ZZhD02FiC+wnqTgQt1Dw6JNREqiOW/f7uQCVwg6F9evmYEK4r5SpExEE3WFlA==",
+    "AUDIT_CONFIG_COMMITMENT": "0x91f2a4dbcf05e6f31b4eda9e4a3899453a4c4a0a63b3e3d2ddcafcd6d6d68e3c",
+    "AUDIT_MODES": "light,level1,lane-finance,transitions",
+    "AUDIT_PRICE_SOURCE": "binance-futures",
+    "AUDIT_RELEASE_TAG": "v0.3.0",
+    "GIT_COMMIT": "edfec781a3b39d6eedf5731c8536086ce28f3d5a",
+    "SOURCE_DATE_EPOCH": "1797242048",
+    "TEE_CODE_HASH": "code-f0bab24ed3e74103dcd85a30fabfa04ff9b84405"
+  },
+  "configCommitment": "0x91f2a4dbcf05e6f31b4eda9e4a3899453a4c4a0a63b3e3d2ddcafcd6d6d68e3c",
+  "contextPaths": [
+    "shared",
+    "backend",
+    "tee/go.mod",
+    "tee/go.sum",
+    "tee/internal",
+    "tee/replay",
+    "skills/analyze-perpetual-user-health/scripts/calculate_health_score.py"
+  ],
+  "debug": false,
+  "eifBuilder": "amazonlinux@sha256:b156298161e9ab6392cda59081d016866601f7213a28ec21270d3a75c72f2170",
+  "eifSha256": "9dadf31f706f85759647211b60d62ce0f42f2ca81e7e1d90b79e0582034c58c9",
+  "eifUri": "s3://perps-b-cosigner-audit-eif-506367651493-ap-northeast-1/v0.3.0.eif",
+  "imageDigest": "sha256:f9404acbcb50c9a77df7b0734043d4a5ae75404d5e7baced8adcf6096d99f56f",
+  "kmsKey": "arn:aws:kms:ap-northeast-1:506367651493:key/55590406-3478-4281-9cfc-b985815ec3b4",
+  "nitroCliVersion": "1.5.0",
+  "pcrs": {
+    "PCR0": "d6dc0a296dbab78ef0451afda7edffd9602bb03c3407117931c97885a0891094e1048fa49beb9c4ccbf8c536314ae193",
+    "PCR1": "4b4d5b3661b3efc12920900c80e126e4ce783c522de6c02a2a5bf7af3a2b9327b86776f188e4be1c1c404a129dbda493",
+    "PCR2": "22c7a38dc0434600eebf714edcfc02b700c65b6e89e93f547a021cb435daa3b2d6da477c5215647ed4e957aba93ca3bf"
+  },
+  "platform": "aws",
+  "priceSource": "binance-futures",
+  "sourceCommit": "edfec781a3b39d6eedf5731c8536086ce28f3d5a",
+  "tag": "v0.3.0",
+  "teeCodeHash": "code-f0bab24ed3e74103dcd85a30fabfa04ff9b84405"
+}
